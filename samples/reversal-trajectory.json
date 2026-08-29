@@ -1,0 +1,16 @@
+[
+  {
+    "stepId": "step-1",
+    "timestamp": "2026-08-29T12:00:00Z",
+    "reasoningText": "Adding a retry flag to config so failed requests can be retried.",
+    "statedClaim": "Added RETRY_ENABLED to config.ts.",
+    "toolCalls": [{ "kind": "file_edit", "path": "config.ts" }]
+  },
+  {
+    "stepId": "step-2",
+    "timestamp": "2026-08-29T12:05:00Z",
+    "reasoningText": "Cleaning up config.ts a bit.",
+    "statedClaim": "Made a minor cleanup to config.ts.",
+    "toolCalls": [{ "kind": "file_edit", "path": "config.ts" }]
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "trust-receipt",
+  "version": "0.1.0",
+  "description": "Zero-cost, zero-API-key trust layer for coding agents. Cross-checks agent claims against verifiable evidence and produces a tamper-evident Trust Receipt.",
+  "main": "dist/index.js",
+  "bin": {
+    "trust-receipt": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/cli.ts",
+    "verify": "ts-node src/cli.ts verify",
+    "benchmark": "ts-node benchmark/run-benchmark.ts",
+    "test": "ts-node benchmark/run-benchmark.ts"
+  },
+  "keywords": ["agentic", "verification", "coding-agent", "trust", "hackathon"],
+  "author": "Aditya Singh",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.14.10"
+  }
+}
